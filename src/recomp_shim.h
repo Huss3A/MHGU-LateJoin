@@ -36,7 +36,8 @@ uint32_t hle_alloc(uint32_t size);                   // kept until the game clos
 static inline uint64_t plat_now_ns(void) { return fc_tick() * 625 / 12; }  // (19.2 MHz)
 bool ldn_net_up(void);                               // we are in a hub with a network (looked up once a frame)
 void ldn_send_aux(const void *data, uint32_t len);   // to every other game in it
-#define ldn_crossplay() false
+uint32_t ldn_own_ip(void);                           // ours in the local play network, 0: none
+#define ldn_crossplay() true                         // (always as the recomp in crossplay: UDP broadcasts)
 #define config_live_late_join() true
 #define UI_TEXT(s) s
 int game_text_language(void);
@@ -52,4 +53,4 @@ typedef int pthread_mutex_t;
 
 void latejoin_init(void);
 void latejoin_tick(Cpu *c);
-void latejoin_aux_received(const void *data, uint32_t len);
+void latejoin_udp_received(uint32_t src_ip, const void *data, uint32_t len);
