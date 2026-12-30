@@ -20,7 +20,7 @@ players in the same crossplay hub can late join each other's quests.
 ## Install
 1. Download `LateJoin-<version>.zip` from the Releases page.
 2. Put the `LateJoin` folder from it into the game's mods folder (Ryujinx: right-click the game > Open Mods Directory).
-3. Start the game. Forge's log says `[LateJoin] ready, 14 hooks`.
+3. Start the game. Forge's log says `[LateJoin] ready, 15 hooks`.
 
 ## In the game
 The Quest Board shows one of these on a quest that has departed:

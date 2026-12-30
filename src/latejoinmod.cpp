@@ -35,7 +35,7 @@ uint32_t g_ip, g_bcast;
 int g_sock = -1;
 
 // ---- hooks: each detour hands its arguments over as registers, the form latejoin.c takes them in
-constexpr int kHooks = 14;
+constexpr int kHooks = 15;
 typedef uint64_t (*Fn)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t);
 struct Slot { uint32_t fn; HostFn to; Fn orig; uint32_t high; bool seen; } g_h[kHooks];
 int g_n;
@@ -55,7 +55,7 @@ Fn g_detour[kHooks];
 template <int... I> void Fill(Seq<I...>) { Fn d[] = {Detour<I>...}; for (int i = 0; i < kHooks; i++) g_detour[i] = d[i]; }
 
 // Every function's first instruction in MHGU 1.4.0 (e51ff004: another plugin's hook, ours goes in front of it)
-const uint32_t kFirst[kHooks][2] = {{0x5bdba0u, 0xe92d4bf0u}, {0x205d74u, 0xe92d4ff0u}, {0xdbabf4u, 0xe92d47f0u}, {0x4197b8u, 0xe92d41f0u}, {0x5c06b4u, 0xe92d4830u}, {0x5c0714u, 0xe92d4830u}, {0x5ad71cu, 0xe92d41f0u}, {0x3f4554u, 0xe92d41f0u}, {0x81171cu, 0xe92d4ff0u}, {0x75bc7cu, 0xe590005cu}, {0x866324u, 0xe92d4830u}, {0x3e1c04u, 0xe92d4ff0u}, {0x5a57e0u, 0xe92d4010u}, {0x5a9490u, 0xe92d4ff0u}};
+const uint32_t kFirst[kHooks][2] = {{0x5bdba0u, 0xe92d4bf0u}, {0x205d74u, 0xe92d4ff0u}, {0xdbabf4u, 0xe92d47f0u}, {0x4197b8u, 0xe92d41f0u}, {0x5c06b4u, 0xe92d4830u}, {0x5c0714u, 0xe92d4830u}, {0x5ad71cu, 0xe92d41f0u}, {0x3f4554u, 0xe92d41f0u}, {0x81171cu, 0xe92d4ff0u}, {0x75bc7cu, 0xe590005cu}, {0x866324u, 0xe92d4830u}, {0x3e1c04u, 0xe92d4ff0u}, {0x5a57e0u, 0xe92d4010u}, {0x5a9490u, 0xe92d4ff0u}, {0x3e29f4u, 0xe92d4070u}};
 bool RightGame() {
     for (auto& f : kFirst) {
         uint32_t w = LD32(M(f[0]));
