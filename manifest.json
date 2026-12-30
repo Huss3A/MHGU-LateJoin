@@ -1,7 +1,7 @@
 {
   "manifest_version": 4,
   "id": "kat/late-join",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "name": "Late Join",
   "authors": ["Kat"],
   "description": "Join a hub quest after it has departed. For Switch emulators; every hunter in the quest needs it.",
