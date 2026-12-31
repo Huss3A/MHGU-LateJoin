@@ -32,8 +32,8 @@ The Quest Board shows one of these on a quest that has departed:
 
 - The newcomer gets the same monsters with the same HP, and their hits count for everybody.
 - The newcomer gets the quest as it stands: faints and reward, what is left to hunt or deliver, the supply box, the later
-  monsters of a hunt-a-thon, broken walls and rocks, and in a siege (Lao-Shan Lung) the fort and the Dragonator. If the quest
-  ends while they are still loading, it ends for them too.
+  monsters of a hunt-a-thon, broken walls and rocks, in a siege (Lao-Shan Lung) the fort and the Dragonator, and how far the
+  fight with Ahtal-Ka is. If the quest ends while they are still loading, it ends for them too.
 - Palicos follow the game's own rule: with two hunters they stay, with a third they leave.
 - Prowlers work, as host, as early joiner and as latecomer.
 
