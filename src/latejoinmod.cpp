@@ -164,7 +164,7 @@ void copy_text(char* to, uint32_t size, const char* s) {
 
 EXPORT void forge_onLoad(PluginInitParam* p) {
     g_real = fc_runCtors();
-    p->major = 1, p->minor = 1, p->patch = 0;  // (manifest.json has it too)
+    p->major = 1, p->minor = 1, p->patch = 1;  // (manifest.json has it too)
     copy_text(p->name, sizeof p->name, "Late Join");
     g_base = forge_mem_getMainTextAddr();
 }

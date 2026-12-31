@@ -14,7 +14,7 @@ sign up, go to the gate and ready up as usual, and you are let into the running 
 
 This is for emulators only: on the [MHGURecomp](https://github.com/morerokk/MHGURecomp) PC port the plugin turns itself off.
 There, late join is part of the port itself (same logic, since
-[pull request 622](https://github.com/morerokk/MHGURecomp/pull/622)). With version 0.25.0 of the port or newer, emulator and PC
+[pull request 622](https://github.com/morerokk/MHGURecomp/pull/622)). With version 0.25.3 of the port or newer, emulator and PC
 players in the same crossplay hub can late join each other's quests.
 
 ## Install
